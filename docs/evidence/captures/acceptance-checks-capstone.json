@@ -1,0 +1,18 @@
+{
+ "capture_id": "ai103-ep14-acceptance-checks-capstone",
+ "episode": "14",
+ "kind": "ACTUAL_EXECUTION",
+ "git_commit": "b83b4f5",
+ "git_describe": "ep14-end",
+ "command": "python capstone/acceptance_checks.py capstone/sample_submission",
+ "cwd": "../../../../private/var/folders/5m/t89_j2g102ggv9x5vcy3tf200000gn/T/tmp1tuwuguk/ep14-end",
+ "exit_status": 0,
+ "stdout": "PASS grounding\nPASS agent and approval gate\nPASS evaluation\nPASS modality\n4 of 4 checks passed\n",
+ "stderr": "",
+ "started_utc": "2026-12-14T20:05:41Z",
+ "duration_s": 0.15,
+ "output_sha256": "0ab575438ae1c9a7d4e69a6b73dfbe97067cd7635da21275698c485e631920b5",
+ "changed_files": [],
+ "sanitisation": "CLEAN_NO_CHANGES",
+ "machine": "Darwin x86_64"
+}

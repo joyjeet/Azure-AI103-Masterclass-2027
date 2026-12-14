@@ -1,0 +1,18 @@
+{
+ "capture_id": "ai103-ep10-pytest-solutions-ch10",
+ "episode": "10",
+ "kind": "ACTUAL_EXECUTION",
+ "git_commit": "ad6c12d",
+ "git_describe": "ep10-end",
+ "command": "python -m pytest -q -p no:cacheprovider solutions/ch10",
+ "cwd": "../../../../private/var/folders/5m/t89_j2g102ggv9x5vcy3tf200000gn/T/tmp1tuwuguk/ep10-end",
+ "exit_status": 0,
+ "stdout": "..........................                                               [100%]\n26 passed in 0.06s\n",
+ "stderr": "",
+ "started_utc": "2026-12-14T20:05:37Z",
+ "duration_s": 0.51,
+ "output_sha256": "003a85237b3fe1c6c60d49d9f8d440f2424e616404f2fe8d9cba3a5f735000d0",
+ "changed_files": [],
+ "sanitisation": "CLEAN_NO_CHANGES",
+ "machine": "Darwin x86_64"
+}

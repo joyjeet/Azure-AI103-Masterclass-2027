@@ -1,0 +1,18 @@
+{
+ "capture_id": "ai103-ep14-analyzer-check-ch14-solution",
+ "episode": "14",
+ "kind": "ACTUAL_EXECUTION",
+ "git_commit": "b83b4f5",
+ "git_describe": "ep14-end",
+ "command": "python solutions/ch14/analyzer_check.py solutions/ch14/damage_form_analyzer.json",
+ "cwd": "../../../../private/var/folders/5m/t89_j2g102ggv9x5vcy3tf200000gn/T/tmp1tuwuguk/ep14-end",
+ "exit_status": 0,
+ "stdout": "0 error(s), 0 warning(s)\n",
+ "stderr": "",
+ "started_utc": "2026-12-14T20:05:41Z",
+ "duration_s": 0.14,
+ "output_sha256": "9e24b23dfbf0c38883fdce85c6b1ef1552a29e6a9abdcff111d3bd3719297d65",
+ "changed_files": [],
+ "sanitisation": "CLEAN_NO_CHANGES",
+ "machine": "Darwin x86_64"
+}

@@ -1,0 +1,18 @@
+{
+ "capture_id": "ai103-ep02-config-ch02-data-zone",
+ "episode": "02",
+ "kind": "ACTUAL_EXECUTION",
+ "git_commit": "de0e5b1",
+ "git_describe": "ep02-end",
+ "command": "PYTHONPATH=src/python python solutions/ch02/ch02_config_solution.py data_zone steady_high_volume",
+ "cwd": "../../../../private/var/folders/5m/t89_j2g102ggv9x5vcy3tf200000gn/T/tmp1tuwuguk/ep02-end",
+ "exit_status": 0,
+ "stdout": "Data Zone Provisioned | sku: DataZoneProvisionedManaged | processing: data_zone | billing: reserved_ptu\n",
+ "stderr": "",
+ "started_utc": "2026-12-14T20:05:29Z",
+ "duration_s": 0.14,
+ "output_sha256": "4e49a109b8db7326bc12b6591187735e4a6df20609d7fe02fcf8f6161fc79268",
+ "changed_files": [],
+ "sanitisation": "CLEAN_NO_CHANGES",
+ "machine": "Darwin x86_64"
+}

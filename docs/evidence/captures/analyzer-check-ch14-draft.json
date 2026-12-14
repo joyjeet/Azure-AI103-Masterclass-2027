@@ -1,0 +1,18 @@
+{
+ "capture_id": "ai103-ep14-analyzer-check-ch14-draft",
+ "episode": "14",
+ "kind": "ACTUAL_EXECUTION",
+ "git_commit": "b83b4f5",
+ "git_describe": "ep14-end",
+ "command": "python solutions/ch14/analyzer_check.py exercises/ch14/draft_damage_form_analyzer.json",
+ "cwd": "../../../../private/var/folders/5m/t89_j2g102ggv9x5vcy3tf200000gn/T/tmp1tuwuguk/ep14-end",
+ "exit_status": 1,
+ "stdout": "ERROR analyzerId: use letters, numbers, dots or underscores\nERROR baseAnalyzerId: must be one of prebuilt-document, prebuilt-audio, prebuilt-video, prebuilt-image\nERROR fields.BookingNumber: extract requires estimateSourceAndConfidence\nERROR fields.Findings: array needs items\nERROR fields.Summary: method must be one of generate, extract, classify\nERROR fields.TotalFeesEur: extract requires estimateSourceAndConfidence\nERROR fields.TotalFeesEur: type must be one of string, number, boolean, date, object, array\nWARNING fields.DamageType: classify works best with an enum\nWARNING fields.DamageType: no description\n7 error(s), 2 warning(s)\n",
+ "stderr": "",
+ "started_utc": "2026-12-14T20:05:41Z",
+ "duration_s": 0.14,
+ "output_sha256": "71bb9ce503721fe05b00cd7c581e471d0ebda6ea15c47a593f38d2c0464f0351",
+ "changed_files": [],
+ "sanitisation": "CLEAN_NO_CHANGES",
+ "machine": "Darwin x86_64"
+}

@@ -1,0 +1,18 @@
+{
+ "capture_id": "ai103-ep05-pytest-ch05-safety",
+ "episode": "05",
+ "kind": "ACTUAL_EXECUTION",
+ "git_commit": "483234c",
+ "git_describe": "ep05-end",
+ "command": "python -m pytest -q -p no:cacheprovider solutions/ch05/test_ch05_safety.py",
+ "cwd": "../../../../private/var/folders/5m/t89_j2g102ggv9x5vcy3tf200000gn/T/tmp1tuwuguk/ep05-end",
+ "exit_status": 0,
+ "stdout": ".............                                                            [100%]\n13 passed in 0.03s\n",
+ "stderr": "",
+ "started_utc": "2026-12-14T20:05:32Z",
+ "duration_s": 0.48,
+ "output_sha256": "98655e7021ac331f4caa1e4f030ed8a7afd1359a50e01f2ee5a7d8caf517f5a9",
+ "changed_files": [],
+ "sanitisation": "CLEAN_NO_CHANGES",
+ "machine": "Darwin x86_64"
+}

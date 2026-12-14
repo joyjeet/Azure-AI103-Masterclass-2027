@@ -1,0 +1,18 @@
+{
+ "capture_id": "ai103-ep01-pytest-solutions-ch01",
+ "episode": "01",
+ "kind": "ACTUAL_EXECUTION",
+ "git_commit": "83eeec7",
+ "git_describe": "ep01-end",
+ "command": "python -m pytest -q solutions/ch01",
+ "cwd": "../../../../private/var/folders/5m/t89_j2g102ggv9x5vcy3tf200000gn/T/tmp1tuwuguk/ep01-end",
+ "exit_status": 0,
+ "stdout": ".......................                                                  [100%]\n23 passed in 0.05s\n",
+ "stderr": "",
+ "started_utc": "2026-12-14T20:05:28Z",
+ "duration_s": 0.53,
+ "output_sha256": "71c18d2be4ac838cfbe818395c3feba504078eda0baed141e24a8cad6d34a3f9",
+ "changed_files": [],
+ "sanitisation": "CLEAN_NO_CHANGES",
+ "machine": "Darwin x86_64"
+}

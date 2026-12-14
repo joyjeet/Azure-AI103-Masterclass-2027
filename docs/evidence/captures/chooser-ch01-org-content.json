@@ -1,0 +1,18 @@
+{
+ "capture_id": "ai103-ep01-chooser-ch01-org-content",
+ "episode": "01",
+ "kind": "ACTUAL_EXECUTION",
+ "git_commit": "83eeec7",
+ "git_describe": "ep01-end",
+ "command": "PYTHONPATH=src/python python solutions/ch01/ch01_chooser_solution.py ground_on_org_content citations few_uploaded_files",
+ "cwd": "../../../../private/var/folders/5m/t89_j2g102ggv9x5vcy3tf200000gn/T/tmp1tuwuguk/ep01-end",
+ "exit_status": 0,
+ "stdout": "1. Foundry IQ knowledge base (Azure AI Search, agentic retrieval) | matched: citations, ground_on_org_content | boundary: If you only need a few uploaded files, file search is lighter weight.\n2. File search tool | matched: few_uploaded_files | boundary: To ground on curated organizational content, use a Foundry IQ knowledge base.\n",
+ "stderr": "",
+ "started_utc": "2026-12-14T20:05:28Z",
+ "duration_s": 0.13,
+ "output_sha256": "f15c3ae8c4ddfac29ede8d40e08f127332ebc5247608bd3a62a37dea33212114",
+ "changed_files": [],
+ "sanitisation": "CLEAN_NO_CHANGES",
+ "machine": "Darwin x86_64"
+}

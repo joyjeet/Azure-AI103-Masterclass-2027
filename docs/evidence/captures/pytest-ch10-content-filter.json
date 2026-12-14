@@ -1,0 +1,18 @@
+{
+ "capture_id": "ai103-ep10-pytest-ch10-content-filter",
+ "episode": "10",
+ "kind": "ACTUAL_EXECUTION",
+ "git_commit": "ad6c12d",
+ "git_describe": "ep10-end",
+ "command": "python -m pytest -q -p no:cacheprovider solutions/ch10 -k content_filter",
+ "cwd": "../../../../private/var/folders/5m/t89_j2g102ggv9x5vcy3tf200000gn/T/tmp1tuwuguk/ep10-end",
+ "exit_status": 0,
+ "stdout": ".                                                                        [100%]\n1 passed, 25 deselected in 0.04s\n",
+ "stderr": "",
+ "started_utc": "2026-12-14T20:05:37Z",
+ "duration_s": 0.49,
+ "output_sha256": "ce12d8499e17ebc9b3c4c4582ac2775ef3a25e04093375bb78667b267f0a8b34",
+ "changed_files": [],
+ "sanitisation": "CLEAN_NO_CHANGES",
+ "machine": "Darwin x86_64"
+}

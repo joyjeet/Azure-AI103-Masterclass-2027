@@ -1,0 +1,19 @@
+{
+ "capture_id": "ai103-ep02-ep02-project-endpoint",
+ "episode": "02",
+ "kind": "ACTUAL_EXECUTION",
+ "environment": "AZURE (OD-AI103-A2 course group; ids masked)",
+ "git_commit": "de0e5b1",
+ "git_describe": "ep02-end",
+ "command": "az cognitiveservices account project show --name trailhead-foundry-202612142015 --project-name rental-assistant --query 'properties.endpoints.\"AI Foundry API\"' --output tsv --resource-group rg-ai103-course-lab-202612142015",
+ "cwd": ".",
+ "exit_status": 0,
+ "stdout": "https://trailhead-foundry-202612142015.services.ai.azure.com/api/projects/rental-assistant\n",
+ "stderr": "",
+ "started_utc": "2026-12-14T20:17:14Z",
+ "duration_s": 1.43,
+ "output_sha256": "16b3770a10152cc40381fdd1bbf8a88a8d8c7fbcefd9dd00418544a66d47b5f1",
+ "changed_files": [],
+ "sanitisation": "IDS_MASKED",
+ "machine": "Darwin x86_64"
+}

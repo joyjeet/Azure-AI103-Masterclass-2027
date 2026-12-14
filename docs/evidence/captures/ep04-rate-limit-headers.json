@@ -1,0 +1,19 @@
+{
+ "capture_id": "ai103-ep04-ep04-rate-limit-headers",
+ "episode": "04",
+ "kind": "ACTUAL_EXECUTION",
+ "environment": "AZURE (OD-AI103-A2 course group; ids masked)",
+ "git_commit": "07e9c7d",
+ "git_describe": "ep04-end",
+ "command": "PYTHONPATH=src/python python labs/ch04/rate_limit_headers.py",
+ "cwd": ".",
+ "exit_status": 0,
+ "stdout": "HTTP status: 200\nx-ratelimit-limit-requests: 100\nx-ratelimit-limit-tokens: 10000\nx-ratelimit-remaining-requests: 99\nx-ratelimit-remaining-tokens: 9992\nretry-after-ms: None\nNear the limit (10% or less left): False\n",
+ "stderr": "",
+ "started_utc": "2026-12-14T20:21:43Z",
+ "duration_s": 2.14,
+ "output_sha256": "df19810f806d8cbeb2e8617fca49e1e13abafcfbe0bf4f57593c63d5a28d0ae0",
+ "changed_files": [],
+ "sanitisation": "IDS_MASKED",
+ "machine": "Darwin x86_64"
+}

@@ -1,0 +1,19 @@
+{
+ "capture_id": "ai103-ep04-ep04-retry-options",
+ "episode": "04",
+ "kind": "ACTUAL_EXECUTION",
+ "environment": "AZURE (OD-AI103-A2 course group; ids masked)",
+ "git_commit": "07e9c7d",
+ "git_describe": "ep04-end",
+ "command": "python labs/ch04/retry_options.py",
+ "cwd": ".",
+ "exit_status": 0,
+ "stdout": "1 ready\n2 ready\n3 ready\n4 ready\n5 ready\n",
+ "stderr": "",
+ "started_utc": "2026-12-14T20:21:46Z",
+ "duration_s": 10.54,
+ "output_sha256": "6a3174605b4606cfabc11a8f6c5adf91df2d2ea724af706bdac56ff727ba15eb",
+ "changed_files": [],
+ "sanitisation": "IDS_MASKED",
+ "machine": "Darwin x86_64"
+}

@@ -1,0 +1,19 @@
+{
+ "capture_id": "ai103-ep02-ep02-agent-version",
+ "episode": "02",
+ "kind": "ACTUAL_EXECUTION",
+ "environment": "AZURE (OD-AI103-A2 course group; ids masked)",
+ "git_commit": "de0e5b1",
+ "git_describe": "ep02-end",
+ "command": "python labs/ch02/create_agent_version.py",
+ "cwd": ".",
+ "exit_status": 0,
+ "stdout": "Agent created (id: trailhead-setup-check:1, name: trailhead-setup-check, version: 1)\nResponse output: No—fuel isn’t included with the stove rental; fuel canisters are sold separately.\nAgent version deleted\n",
+ "stderr": "",
+ "started_utc": "2026-12-14T20:19:35Z",
+ "duration_s": 19.59,
+ "output_sha256": "c3aafbe7bf3447dbed4d0e7a4f70eb8a4e76ad8a4f98d1f181b5093b20427338",
+ "changed_files": [],
+ "sanitisation": "IDS_MASKED",
+ "machine": "Darwin x86_64"
+}

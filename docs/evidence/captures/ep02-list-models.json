@@ -1,0 +1,19 @@
+{
+ "capture_id": "ai103-ep02-ep02-list-models",
+ "episode": "02",
+ "kind": "ACTUAL_EXECUTION",
+ "environment": "AZURE (OD-AI103-A2 course group; ids masked)",
+ "git_commit": "de0e5b1",
+ "git_describe": "ep02-end",
+ "command": "az cognitiveservices account list-models --name trailhead-foundry-202612142015 --query '[?name=='\"'\"'gpt-5.2'\"'\"' || name=='\"'\"'gpt-5-mini'\"'\"'].{name:name, version:version, format:format, skus:join('\"'\"','\"'\"', skus[].name)}' --output table --resource-group rg-ai103-course-lab-202612142015",
+ "cwd": ".",
+ "exit_status": 0,
+ "stdout": "Name        Version     Format    Skus\n----------  ----------  --------  ------------------------------------------------------------------------------------------------------\ngpt-5-mini  2025-08-07  OpenAI    GlobalStandard,ProvisionedManaged,DataZoneProvisionedManaged,GlobalProvisionedManaged,DataZoneStandard\ngpt-5.2     2025-12-11  OpenAI    GlobalStandard,DataZoneStandard,DataZoneProvisionedManaged,GlobalProvisionedManaged\n",
+ "stderr": "",
+ "started_utc": "2026-12-14T20:17:16Z",
+ "duration_s": 3.17,
+ "output_sha256": "75d9df17529fe93b34b7607230277c5626c790425cc8641b6ace2b7f88a652fa",
+ "changed_files": [],
+ "sanitisation": "IDS_MASKED",
+ "machine": "Darwin x86_64"
+}

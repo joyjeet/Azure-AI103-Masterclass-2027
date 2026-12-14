@@ -1,0 +1,19 @@
+{
+ "capture_id": "ai103-ep03-ep03-chat-and-stream",
+ "episode": "03",
+ "kind": "ACTUAL_EXECUTION",
+ "environment": "AZURE (OD-AI103-A2 course group; ids masked)",
+ "git_commit": "1c90b94",
+ "git_describe": "ep03-end",
+ "command": "python labs/ch03/chat_and_stream.py",
+ "cwd": ".",
+ "exit_status": 0,
+ "stdout": "Turn 1: The Basecamp 4-person tent is the best fit for two people and a dog because it has extra space for gear and your pet to sleep comfortably.\nTurn 2: Because the Ridgeline 2-person tent has no spare floor space, it’ll be cramped for two people plus a dog and your gear.\nStreamed: Before returning a rented tent from Trailhead Gear Rentals, check that it’s clean and dry, that all parts (poles, stakes, rainfly, guylines) are present, and that there’s no new damage (tears, broken zippers, bent poles).\nStored responses deleted\n",
+ "stderr": "",
+ "started_utc": "2026-12-14T20:20:01Z",
+ "duration_s": 8.94,
+ "output_sha256": "4e21ccf2ff2a6a8d5a9f0bb3d24c5357fe8b97b30acaafe88891a6e74c03ee2d",
+ "changed_files": [],
+ "sanitisation": "IDS_MASKED",
+ "machine": "Darwin x86_64"
+}

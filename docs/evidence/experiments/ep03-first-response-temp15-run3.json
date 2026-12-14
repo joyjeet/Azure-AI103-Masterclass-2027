@@ -1,0 +1,22 @@
+{
+ "capture_id": "ai103-ep03-ep03-first-response-temp15-run3",
+ "episode": "03",
+ "kind": "ACTUAL_EXECUTION",
+ "environment": "AZURE (OD-AI103-A2 course group; ids masked)",
+ "git_commit": "1c90b94",
+ "git_describe": "ep03-end-dirty",
+ "command": "PYTHONPATH=src/python:solutions/ch03 python labs/ch03/first_response.py",
+ "cwd": ".",
+ "exit_status": 0,
+ "stdout": "Response output: No—fuel canisters are sold separately because they cannot be returned.\nTokens: input 78, output 18\n",
+ "stderr": "",
+ "started_utc": "2026-12-14T20:21:07Z",
+ "duration_s": 5.23,
+ "output_sha256": "9bb9a3f04423d002a9a87a94116f47aac1fa7c9e3eeb2a498ac8522520d3ddfe",
+ "changed_files": [
+  "labs/ch03/first_response.py"
+ ],
+ "edit_diff": "diff --git a/labs/ch03/first_response.py b/labs/ch03/first_response.py\nindex c2ea511..8d9a4b8 100644\n--- a/labs/ch03/first_response.py\n+++ b/labs/ch03/first_response.py\n@@ -40 +40 @@ parts = PromptParts(\n-request = build_request(os.environ[\"MODEL_DEPLOYMENT_NAME\"], parts, temperature=0.2, max_output_tokens=300)\n+request = build_request(os.environ[\"MODEL_DEPLOYMENT_NAME\"], parts, temperature=1.5, max_output_tokens=300)\n",
+ "sanitisation": "IDS_MASKED",
+ "machine": "Darwin x86_64"
+}

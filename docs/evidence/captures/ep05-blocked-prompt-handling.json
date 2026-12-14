@@ -1,0 +1,19 @@
+{
+ "capture_id": "ai103-ep05-ep05-blocked-prompt-handling",
+ "episode": "05",
+ "kind": "ACTUAL_EXECUTION",
+ "environment": "AZURE (OD-AI103-A2 course group; ids masked)",
+ "git_commit": "483234c",
+ "git_describe": "ep05-end",
+ "command": "PYTHONPATH=src/python python labs/ch05/blocked_prompt_handling.py",
+ "cwd": ".",
+ "exit_status": 0,
+ "stdout": "HTTP status: 200\nGuardrail outcome: ok\nfinish_reason: stop\n",
+ "stderr": "",
+ "started_utc": "2026-12-14T20:21:57Z",
+ "duration_s": 8.5,
+ "output_sha256": "b1072031af5b2005de4e481cf5e23bc09431375861de65afd0aa2e934538dd31",
+ "changed_files": [],
+ "sanitisation": "IDS_MASKED",
+ "machine": "Darwin x86_64"
+}

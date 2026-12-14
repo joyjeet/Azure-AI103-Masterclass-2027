@@ -1,0 +1,19 @@
+{
+ "capture_id": "ai103-ep04-ep04-keyless-project-client",
+ "episode": "04",
+ "kind": "ACTUAL_EXECUTION",
+ "environment": "AZURE (OD-AI103-A2 course group; ids masked)",
+ "git_commit": "07e9c7d",
+ "git_describe": "ep04-end",
+ "command": "python labs/ch04/keyless_project_client.py",
+ "cwd": ".",
+ "exit_status": 0,
+ "stdout": "Response output: Trailhead Gear Rentals rents outdoor gear and equipment (such as camping and hiking gear).\n",
+ "stderr": "",
+ "started_utc": "2026-12-14T20:21:38Z",
+ "duration_s": 4.19,
+ "output_sha256": "653c75ef6c0591bdb791b49575719eb701a673d474bfe0054a9ab237c655de3e",
+ "changed_files": [],
+ "sanitisation": "IDS_MASKED",
+ "machine": "Darwin x86_64"
+}

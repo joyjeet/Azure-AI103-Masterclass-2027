@@ -1,0 +1,19 @@
+{
+ "capture_id": "ai103-ep02-ep02-project-create",
+ "episode": "02",
+ "kind": "ACTUAL_EXECUTION",
+ "environment": "AZURE (OD-AI103-A2 course group; ids masked)",
+ "git_commit": "de0e5b1",
+ "git_describe": "ep02-end",
+ "command": "az cognitiveservices account project create --name trailhead-foundry-202612142015 --project-name rental-assistant --location eastus2 --resource-group rg-ai103-course-lab-202612142015",
+ "cwd": ".",
+ "exit_status": 0,
+ "stdout": "{\n  \"etag\": \"\\\"a00222fd-0000-0200-0000-6b204ec40000\\\"\",\n  \"id\": \"/subscriptions/<subscription>/resourceGroups/rg-ai103-course-lab-202612142015/providers/Microsoft.CognitiveServices/accounts/trailhead-foundry-202612142015/projects/rental-assistant\",\n  \"identity\": {\n    \"principalId\": \"b190a7cf-c9e6-4293-92d6-1f240d9cf7a6\",\n    \"tenantId\": \"<tenant>\",\n    \"type\": \"SystemAssigned\",\n    \"userAssignedIdentities\": null\n  },\n  \"location\": \"eastus2\",\n  \"name\": \"trailhead-foundry-202612142015/rental-assistant\",\n  \"properties\": {\n    \"description\": null,\n    \"displayName\": null,\n    \"endpoints\": {\n      \"AI Foundry API\": \"https://trailhead-foundry-202612142015.services.ai.azure.com/api/projects/rental-assistant\"\n    },\n    \"isDefault\": true,\n    \"provisioningState\": \"Succeeded\"\n  },\n  \"resourceGroup\": \"rg-ai103-course-lab-202612142015\",\n  \"systemData\": {\n    \"createdAt\": \"2026-12-14T20:17:03.739511+00:00\",\n    \"createdBy\": \"<user>\",\n    \"createdByType\": \"User\",\n    \"lastModifiedAt\": \"2026-12-14T20:17:03.739511+00:00\",\n    \"lastModifiedBy\": \"<user>\",\n    \"lastModifiedByType\": \"User\"\n  },\n  \"tags\": null,\n  \"type\": \"Microsoft.CognitiveServices/accounts/projects\"\n}\n",
+ "stderr": "",
+ "started_utc": "2026-12-14T20:17:02Z",
+ "duration_s": 8.02,
+ "output_sha256": "2cc0e2812b57625158cae5bd25a6c3cd0fa41a28566db1b265604c6ebdb78b39",
+ "changed_files": [],
+ "sanitisation": "IDS_MASKED",
+ "machine": "Darwin x86_64"
+}

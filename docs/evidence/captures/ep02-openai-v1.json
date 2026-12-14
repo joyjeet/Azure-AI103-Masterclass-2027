@@ -1,0 +1,19 @@
+{
+ "capture_id": "ai103-ep02-ep02-openai-v1",
+ "episode": "02",
+ "kind": "ACTUAL_EXECUTION",
+ "environment": "AZURE (OD-AI103-A2 course group; ids masked)",
+ "git_commit": "de0e5b1",
+ "git_describe": "ep02-end",
+ "command": "python labs/ch02/openai_v1_endpoint.py",
+ "cwd": ".",
+ "exit_status": 0,
+ "stdout": "Response output: connected\n",
+ "stderr": "",
+ "started_utc": "2026-12-14T20:19:28Z",
+ "duration_s": 6.28,
+ "output_sha256": "3086b1bacf57261501d8b52cd45d23ff3ff8baa1dabbaebd5131c4a2a0bd01ac",
+ "changed_files": [],
+ "sanitisation": "IDS_MASKED",
+ "machine": "Darwin x86_64"
+}

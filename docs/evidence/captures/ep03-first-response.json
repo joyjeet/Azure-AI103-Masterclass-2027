@@ -1,0 +1,19 @@
+{
+ "capture_id": "ai103-ep03-ep03-first-response",
+ "episode": "03",
+ "kind": "ACTUAL_EXECUTION",
+ "environment": "AZURE (OD-AI103-A2 course group; ids masked)",
+ "git_commit": "1c90b94",
+ "git_describe": "ep03-end",
+ "command": "PYTHONPATH=src/python:solutions/ch03 python labs/ch03/first_response.py",
+ "cwd": ".",
+ "exit_status": 0,
+ "stdout": "Response output: No—fuel canisters are sold separately because they cannot be returned.\nTokens: input 78, output 18\n",
+ "stderr": "",
+ "started_utc": "2026-12-14T20:19:55Z",
+ "duration_s": 5.82,
+ "output_sha256": "9bb9a3f04423d002a9a87a94116f47aac1fa7c9e3eeb2a498ac8522520d3ddfe",
+ "changed_files": [],
+ "sanitisation": "IDS_MASKED",
+ "machine": "Darwin x86_64"
+}

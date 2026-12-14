@@ -1,0 +1,19 @@
+{
+ "capture_id": "ai103-ep02-ep02-deployment-create",
+ "episode": "02",
+ "kind": "ACTUAL_EXECUTION",
+ "environment": "AZURE (OD-AI103-A2 course group; ids masked)",
+ "git_commit": "de0e5b1",
+ "git_describe": "ep02-end",
+ "command": "az cognitiveservices account deployment create --name trailhead-foundry-202612142015 --deployment-name trailhead-chat --model-name gpt-5.2 --model-version 2025-12-11 --model-format OpenAI --sku-capacity 10 --sku-name GlobalStandard --resource-group rg-ai103-course-lab-202612142015",
+ "cwd": ".",
+ "exit_status": 0,
+ "stdout": "{\n  \"etag\": \"\\\"354ebf3d-1d27-482b-8b99-e9cea6c951bd\\\"\",\n  \"id\": \"/subscriptions/<subscription>/resourceGroups/rg-ai103-course-lab-202612142015/providers/Microsoft.CognitiveServices/accounts/trailhead-foundry-202612142015/deployments/trailhead-chat\",\n  \"name\": \"trailhead-chat\",\n  \"properties\": {\n    \"callRateLimit\": null,\n    \"capabilities\": {\n      \"agentsV2\": \"true\",\n      \"area\": \"US\",\n      \"assistants\": \"true\",\n      \"chatCompletion\": \"true\",\n      \"responses\": \"true\"\n    },\n    \"capacitySettings\": null,\n    \"currentCapacity\": 10,\n    \"deploymentState\": \"Running\",\n    \"dynamicThrottlingEnabled\": null,\n    \"model\": {\n      \"callRateLimit\": null,\n      \"format\": \"OpenAI\",\n      \"name\": \"gpt-5.2\",\n      \"publisher\": null,\n      \"source\": null,\n      \"sourceAccount\": null,\n      \"version\": \"2025-12-11\"\n    },\n    \"parentDeploymentName\": null,\n    \"provisioningState\": \"Succeeded\",\n    \"raiPolicyName\": \"Microsoft.DefaultV2\",\n    \"rateLimits\": [\n      {\n        \"count\": 100.0,\n        \"dynamicThrottlingEnabled\": null,\n        \"key\": \"request\",\n        \"matchPatterns\": null,\n        \"minCount\": null,\n        \"renewalPeriod\": 60.0\n      },\n      {\n        \"count\": 10000.0,\n        \"dynamicThrottlingEnabled\": null,\n        \"key\": \"token\",\n        \"matchPatterns\": null,\n        \"minCount\": null,\n        \"renewalPeriod\": 60.0\n      }\n    ],\n    \"routing\": null,\n    \"scaleSettings\": null,\n    \"serviceTier\": null,\n    \"spilloverDeploymentName\": null,\n    \"versionUpgradeOption\": \"OnceNewDefaultVersionAvailable\"\n  },\n  \"resourceGroup\": \"rg-ai103-course-lab-202612142015\",\n  \"sku\": {\n    \"capacity\": 10,\n    \"family\": null,\n    \"name\": \"GlobalStandard\",\n    \"size\": null,\n    \"tier\": null\n  },\n  \"systemData\": {\n    \"createdAt\": \"2026-12-14T20:17:31.508993+00:00\",\n    \"createdBy\": \"<user>\",\n    \"createdByType\": \"User\",\n    \"lastModifiedAt\": \"2026-12-14T20:17:31.508993+00:00\",\n    \"lastModifiedBy\": \"<user>\",\n    \"lastModifiedByType\": \"User\"\n  },\n  \"tags\": null,\n  \"type\": \"Microsoft.CognitiveServices/accounts/deployments\"\n}\n",
+ "stderr": "",
+ "started_utc": "2026-12-14T20:17:30Z",
+ "duration_s": 6.85,
+ "output_sha256": "48aa75b0f008f87d784745d6872c4ca13b79429c7350e7ccafdb89b9b7f4ce01",
+ "changed_files": [],
+ "sanitisation": "IDS_MASKED",
+ "machine": "Darwin x86_64"
+}

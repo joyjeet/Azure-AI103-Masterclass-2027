@@ -1,0 +1,19 @@
+{
+ "capture_id": "ai103-ep02-ep02-account-state",
+ "episode": "02",
+ "kind": "ACTUAL_EXECUTION",
+ "environment": "AZURE (OD-AI103-A2 course group; ids masked)",
+ "git_commit": "de0e5b1",
+ "git_describe": "ep02-end",
+ "command": "az cognitiveservices account show --name trailhead-foundry-202612142015 --query properties.provisioningState --output tsv --resource-group rg-ai103-course-lab-202612142015",
+ "cwd": ".",
+ "exit_status": 0,
+ "stdout": "Succeeded\n",
+ "stderr": "",
+ "started_utc": "2026-12-14T20:17:00Z",
+ "duration_s": 1.41,
+ "output_sha256": "8e6ca9f838778e1d3970832b22beaf9f87563f4b8669292c0c002d4f937dfe52",
+ "changed_files": [],
+ "sanitisation": "IDS_MASKED",
+ "machine": "Darwin x86_64"
+}

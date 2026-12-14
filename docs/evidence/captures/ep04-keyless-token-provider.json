@@ -1,0 +1,19 @@
+{
+ "capture_id": "ai103-ep04-ep04-keyless-token-provider",
+ "episode": "04",
+ "kind": "ACTUAL_EXECUTION",
+ "environment": "AZURE (OD-AI103-A2 course group; ids masked)",
+ "git_commit": "07e9c7d",
+ "git_describe": "ep04-end",
+ "command": "python labs/ch04/keyless_token_provider.py",
+ "cwd": ".",
+ "exit_status": 0,
+ "stdout": "One reason is improved security: keyless methods (like passkeys) reduce phishing risk because there’s no password for attackers to steal or trick you into entering.\n",
+ "stderr": "",
+ "started_utc": "2026-12-14T20:21:34Z",
+ "duration_s": 3.61,
+ "output_sha256": "00a08b2b2b4d638bd7b86dccbb4eb18d0b449d228f183853c51174a2ed827af5",
+ "changed_files": [],
+ "sanitisation": "IDS_MASKED",
+ "machine": "Darwin x86_64"
+}

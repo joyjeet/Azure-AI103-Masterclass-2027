@@ -1,0 +1,98 @@
+[
+ {
+  "sku": "TG-TENT-2",
+  "name": "Ridgeline 2-person tent",
+  "category": "tents",
+  "daily_rate_eur": 18,
+  "capacity_people": 2,
+  "notes": "3-season, 2.1 kg, freestanding"
+ },
+ {
+  "sku": "TG-TENT-4",
+  "name": "Basecamp 4-person tent",
+  "category": "tents",
+  "daily_rate_eur": 29,
+  "capacity_people": 4,
+  "notes": "3-season, 5.4 kg, two doors"
+ },
+ {
+  "sku": "TG-BAG-0",
+  "name": "Frostline sleeping bag",
+  "category": "sleeping",
+  "daily_rate_eur": 12,
+  "capacity_people": 1,
+  "notes": "comfort limit -7 C, synthetic fill"
+ },
+ {
+  "sku": "TG-BAG-10",
+  "name": "Meadow sleeping bag",
+  "category": "sleeping",
+  "daily_rate_eur": 8,
+  "capacity_people": 1,
+  "notes": "comfort limit 10 C, 0.9 kg"
+ },
+ {
+  "sku": "TG-PAD-R4",
+  "name": "Summit insulated pad",
+  "category": "sleeping",
+  "daily_rate_eur": 6,
+  "capacity_people": 1,
+  "notes": "R-value 4.2, inflatable"
+ },
+ {
+  "sku": "TG-STOVE-1",
+  "name": "Ember canister stove",
+  "category": "cooking",
+  "daily_rate_eur": 5,
+  "capacity_people": 2,
+  "notes": "boils 1 litre in about 4 minutes; fuel not included"
+ },
+ {
+  "sku": "TG-PACK-55",
+  "name": "Traverse 55 litre backpack",
+  "category": "packs",
+  "daily_rate_eur": 11,
+  "capacity_people": 1,
+  "notes": "adjustable torso, rain cover"
+ },
+ {
+  "sku": "TG-PACK-30",
+  "name": "Daybreak 30 litre daypack",
+  "category": "packs",
+  "daily_rate_eur": 7,
+  "capacity_people": 1,
+  "notes": "hydration sleeve"
+ },
+ {
+  "sku": "TG-KAYAK-1",
+  "name": "Cove single kayak",
+  "category": "water",
+  "daily_rate_eur": 42,
+  "capacity_people": 1,
+  "notes": "3.2 m, paddle and buoyancy aid included"
+ },
+ {
+  "sku": "TG-SNOW-S",
+  "name": "Drift snowshoes",
+  "category": "winter",
+  "daily_rate_eur": 14,
+  "capacity_people": 1,
+  "notes": "for loads up to 110 kg"
+ },
+ {
+  "sku": "TG-GPS-1",
+  "name": "Waypoint handheld GPS",
+  "category": "navigation",
+  "daily_rate_eur": 9,
+  "capacity_people": 1,
+  "notes": "preloaded regional maps, 2 AA batteries"
+ },
+ {
+  "sku": "TG-BEAR-1",
+  "name": "Canyon bear canister",
+  "category": "safety",
+  "daily_rate_eur": 4,
+  "capacity_people": 2,
+  "notes": "11 litres; required in some parks"
+ }
+]

@@ -1,0 +1,20 @@
+{
+  "note": "Fictional utterances written for this course. The two hypothesis lines are invented examples of recognition errors, not output of any speech service.",
+  "utterances": [
+    {
+      "reference": "I want to rent the Ridgeline tent and two Frostline sleeping bags",
+      "base": "I want to rent the ridge line tent and two frost line sleeping bags",
+      "custom": "I want to rent the Ridgeline tent and two Frostline sleeping bags"
+    },
+    {
+      "reference": "Is fuel included with the Ember canister stove?",
+      "base": "is fuel included with the amber canister stove",
+      "custom": "is fuel included with the Ember canister stove"
+    },
+    {
+      "reference": "The late fee is capped at the replacement value",
+      "base": "the late fee is capped at the replacement value",
+      "custom": "the late fee is capped at replacement value"
+    }
+  ]
+}

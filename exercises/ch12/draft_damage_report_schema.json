@@ -1,0 +1,12 @@
+{
+  "type": "object",
+  "properties": {
+    "sku": {"type": "string", "pattern": "^TG-[A-Z0-9-]+$"},
+    "damage_type": {"type": "string", "enum": ["wet_tent", "broken_pole", "punctured_pad", "lost_item", "normal_wear", "other"]},
+    "pole_sections": {"type": "integer", "minimum": 0},
+    "customer_tone": {"type": "string", "enum": ["calm", "frustrated", "angry"]},
+    "topics": {"type": "array", "items": {"type": "string"}, "maxItems": 5},
+    "summary": {"type": "string"}
+  },
+  "required": ["damage_type", "customer_tone", "summary"]
+}

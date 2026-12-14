@@ -1,0 +1,13 @@
+{
+  "type": "object",
+  "properties": {
+    "sku": {"type": ["string", "null"], "description": "Catalogue SKU if the note names one, otherwise null"},
+    "damage_type": {"type": "string", "enum": ["wet_tent", "broken_pole", "punctured_pad", "lost_item", "normal_wear", "other"]},
+    "pole_sections": {"type": ["integer", "null"], "description": "Number of broken pole sections, otherwise null"},
+    "customer_tone": {"type": "string", "enum": ["calm", "frustrated", "angry"]},
+    "topics": {"type": "array", "items": {"type": "string"}},
+    "summary": {"type": "string", "description": "One sentence, facts from the note only"}
+  },
+  "required": ["sku", "damage_type", "pole_sections", "customer_tone", "topics", "summary"],
+  "additionalProperties": false
+}

@@ -1,0 +1,18 @@
+{
+ "capture_id": "ai103-ep12-strict-schema-ch12-solution",
+ "episode": "12",
+ "kind": "ACTUAL_EXECUTION",
+ "git_commit": "87a509a",
+ "git_describe": "ep12-end",
+ "command": "python solutions/ch12/strict_schema.py solutions/ch12/damage_report_schema.json",
+ "cwd": ".",
+ "exit_status": 0,
+ "stdout": "no problems\n0 problem(s)\n",
+ "stderr": "",
+ "started_utc": "2026-12-14T20:06:19Z",
+ "duration_s": 0.13,
+ "output_sha256": "b59f5525014cf699360fa3032757ed14e76cbab6d184ea012444c2ad19b06474",
+ "changed_files": [],
+ "sanitisation": "CLEAN_NO_CHANGES",
+ "machine": "Darwin x86_64"
+}

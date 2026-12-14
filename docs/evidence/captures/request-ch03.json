@@ -1,0 +1,18 @@
+{
+ "capture_id": "ai103-ep03-request-ch03",
+ "episode": "03",
+ "kind": "ACTUAL_EXECUTION",
+ "git_commit": "1c90b94",
+ "git_describe": "ep03-end",
+ "command": "PYTHONPATH=src/python python solutions/ch03/ch03_request_solution.py",
+ "cwd": ".",
+ "exit_status": 0,
+ "stdout": "{\n  \"model\": \"trailhead-chat\",\n  \"instructions\": \"You answer questions about Trailhead Gear Rentals. Answer in one sentence.\",\n  \"input\": \"Context:\\n---\\nFuel canisters are sold separately.\\n---\\n\\nQuestion: Do you deliver?\\nAnswer: Yes, within 25 km of a shop for a flat fee.\\n\\nQuestion: Is fuel included with the stove?\\nAnswer:\",\n  \"temperature\": 0.2,\n  \"max_output_tokens\": 200\n}\n",
+ "stderr": "",
+ "started_utc": "2026-12-14T20:06:10Z",
+ "duration_s": 0.14,
+ "output_sha256": "c6614a42575bd168a45b0b7eab94f82e94a51f13d4fc5f947312a6e5746b6d4a",
+ "changed_files": [],
+ "sanitisation": "CLEAN_NO_CHANGES",
+ "machine": "Darwin x86_64"
+}

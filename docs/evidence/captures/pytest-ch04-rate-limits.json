@@ -1,0 +1,18 @@
+{
+ "capture_id": "ai103-ep04-pytest-ch04-rate-limits",
+ "episode": "04",
+ "kind": "ACTUAL_EXECUTION",
+ "git_commit": "07e9c7d",
+ "git_describe": "ep04-end",
+ "command": "python -m pytest -q -p no:cacheprovider solutions/ch04/test_ch04_rate_limits.py",
+ "cwd": ".",
+ "exit_status": 0,
+ "stdout": ".........                                                                [100%]\n9 passed in 0.03s\n",
+ "stderr": "",
+ "started_utc": "2026-12-14T20:06:11Z",
+ "duration_s": 0.48,
+ "output_sha256": "b325ad209913aba07a27ad28f847722f4993714235c68d0d6a712b5e0c5001da",
+ "changed_files": [],
+ "sanitisation": "CLEAN_NO_CHANGES",
+ "machine": "Darwin x86_64"
+}

@@ -1,0 +1,18 @@
+{
+ "capture_id": "ai103-ep14-pytest-capstone",
+ "episode": "14",
+ "kind": "ACTUAL_EXECUTION",
+ "git_commit": "b83b4f5",
+ "git_describe": "ep14-end",
+ "command": "python -m pytest -q -p no:cacheprovider capstone",
+ "cwd": ".",
+ "exit_status": 0,
+ "stdout": "...........                                                              [100%]\n11 passed in 0.11s\n",
+ "stderr": "",
+ "started_utc": "2026-12-14T20:06:21Z",
+ "duration_s": 0.58,
+ "output_sha256": "004df61ca98baaede062a9ba425f2132cc6b9838eda6a2d1e3f7ffce631d4ef2",
+ "changed_files": [],
+ "sanitisation": "CLEAN_NO_CHANGES",
+ "machine": "Darwin x86_64"
+}

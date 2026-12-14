@@ -1,0 +1,18 @@
+{
+ "capture_id": "ai103-ep01-chooser-ch01-memory",
+ "episode": "01",
+ "kind": "ACTUAL_EXECUTION",
+ "git_commit": "83eeec7",
+ "git_describe": "ep01-end",
+ "command": "PYTHONPATH=src/python python solutions/ch01/ch01_chooser_solution.py remember_user across_sessions",
+ "cwd": ".",
+ "exit_status": 0,
+ "stdout": "1. Memory (preview, Foundry Agent Service) | matched: across_sessions, remember_user | boundary: If each request stands alone, skip it.\n",
+ "stderr": "",
+ "started_utc": "2026-12-14T20:06:08Z",
+ "duration_s": 0.12,
+ "output_sha256": "8a254048f1db6630c6618f30e9bc2765efa63953ea8679a7a84f1ae3ab03e690",
+ "changed_files": [],
+ "sanitisation": "CLEAN_NO_CHANGES",
+ "machine": "Darwin x86_64"
+}

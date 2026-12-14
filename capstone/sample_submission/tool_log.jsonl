@@ -1,0 +1,4 @@
+{"step": 1, "tool": "search_policies", "arguments": {"query": "broken tent pole fee"}, "approval": null, "executed": true}
+{"step": 2, "tool": "get_catalog_item", "arguments": {"sku": "TG-TENT-2"}, "approval": null, "executed": true}
+{"step": 3, "tool": "apply_fee", "arguments": {"booking": "TG-2027-00418", "amount_eur": 50, "reason": "2 broken pole sections"}, "approval": {"decision": "approved", "by": "shop staff (sample)"}, "executed": true}
+{"step": 4, "tool": "issue_refund", "arguments": {"booking": "TG-2027-00418", "amount_eur": 200}, "approval": {"decision": "rejected", "by": "shop staff (sample)"}, "executed": false}

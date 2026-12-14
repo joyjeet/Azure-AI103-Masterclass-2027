@@ -1,0 +1,6 @@
+{
+  "modality": "document",
+  "input_file": "inputs/damage_form_sample.md",
+  "output": "BookingNumber TG-2027-00418; TotalFeesEur 62; DamageType broken_pole (sample values written by the course author)",
+  "used_by": "tool"
+}

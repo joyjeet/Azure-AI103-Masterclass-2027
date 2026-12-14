@@ -1,0 +1,11 @@
+{
+  "note": "Sample numbers written by the course author to show the format. They are not results of an evaluation run.",
+  "dataset_size": 6,
+  "metrics": {
+    "groundedness": {"score": 4.5, "threshold": 4.0},
+    "relevance": {"score": 4.2, "threshold": 4.0}
+  },
+  "error_analysis": [
+    {"row": "q3", "finding": "The answer left out the reason that canisters cannot be returned.", "action": "Ask for the reason in the instructions and re-run the row."}
+  ]
+}

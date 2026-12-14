@@ -1,0 +1,67 @@
+{
+  "analyzerId": "trailhead_damage_form",
+  "description": "Extracts booking, item, fees and customer confirmation from Trailhead Gear Rentals damage report forms",
+  "baseAnalyzerId": "prebuilt-document",
+  "config": {
+    "enableOcr": true,
+    "enableLayout": true,
+    "returnDetails": true,
+    "estimateFieldSourceAndConfidence": true
+  },
+  "fieldSchema": {
+    "name": "DamageForm",
+    "fields": {
+      "BookingNumber": {
+        "type": "string",
+        "method": "extract",
+        "description": "Booking number printed after the label Booking"
+      },
+      "TotalFeesEur": {
+        "type": "number",
+        "method": "extract",
+        "description": "Total fees in euros, the number after the label Total fees"
+      },
+      "DamageType": {
+        "type": "string",
+        "method": "classify",
+        "description": "Main kind of damage in the findings table",
+        "enum": [
+          "wet_tent",
+          "broken_pole",
+          "punctured_pad",
+          "lost_item",
+          "normal_wear",
+          "other"
+        ]
+      },
+      "Findings": {
+        "type": "array",
+        "method": "generate",
+        "description": "Rows of the findings table",
+        "items": {
+          "type": "object",
+          "properties": {
+            "Finding": {
+              "type": "string"
+            },
+            "Quantity": {
+              "type": "number"
+            },
+            "FeeEur": {
+              "type": "number"
+            }
+          }
+        }
+      },
+      "Summary": {
+        "type": "string",
+        "method": "generate",
+        "description": "One sentence summary of the report, facts from the form only"
+      }
+    }
+  },
+  "models": {
+    "completion": "gpt-5.2",
+    "embedding": "text-embedding-3-large"
+  }
+}

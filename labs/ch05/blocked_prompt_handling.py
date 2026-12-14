@@ -1,4 +1,4 @@
-# NOT YET RUN: written from the documentation on 2026-12-14; no Azure resource was used. Run and capture during production.
+# RAN 2026-12-14: succeeded against a real Foundry project (GPT-5.2, Global Standard); output in docs/evidence/captures/ep05-blocked-prompt-handling.json. Written from the documentation (see SOURCES.md).
 # Follows: https://learn.microsoft.com/en-us/azure/foundry-classic/foundry-models/concepts/content-filter
 #          (response shapes: HTTP 400 with code "content_filter" for a filtered prompt; finish_reason
 #          "content_filter" for a filtered completion) and

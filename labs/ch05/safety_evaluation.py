@@ -1,4 +1,4 @@
-# NOT YET RUN: written from the documentation on 2026-12-14; no Azure resource was used. Run and capture during production.
+# RAN 2026-12-14: succeeded against a real Foundry project (GPT-5.2, Global Standard); output in docs/evidence/captures/ep05-safety-evaluation.json. Written from the documentation (see SOURCES.md).
 # Follows: https://learn.microsoft.com/en-us/azure/foundry/observability/how-to/cloud-evaluation (client setup),
 #          https://learn.microsoft.com/en-us/azure/foundry/observability/how-to/cloud-evaluation-datasets
 #          (inline data, evals.create, evals.runs.create),

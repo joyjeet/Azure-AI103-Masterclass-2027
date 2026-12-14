@@ -1,4 +1,4 @@
-# NOT YET RUN: written from the documentation on 2026-12-14; no Azure resource was used. Run and capture during production.
+# RAN 2026-12-14: succeeded against a real Foundry project (GPT-5.2, Global Standard); output in docs/evidence/captures/ep04-keyless-project-client.json. Written from the documentation (see SOURCES.md).
 # Follows: https://learn.microsoft.com/en-us/azure/foundry/how-to/develop/sdk-overview (project client + OpenAI-compatible client)
 # Needs: a Microsoft Foundry project with one chat model deployment; `az login`; the Foundry User role on the
 #        Foundry resource for the signed-in identity (role assignments can take up to five minutes to apply).

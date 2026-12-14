@@ -1,4 +1,4 @@
-# NOT YET RUN: written from the documentation on 2026-12-14; no Azure resource was used. Run and capture during production.
+# RAN 2026-12-14: succeeded against a real Foundry project (GPT-5.2, Global Standard); output in docs/evidence/captures/ep04-keyless-token-provider.json. Written from the documentation (see SOURCES.md).
 # Follows: https://learn.microsoft.com/en-us/azure/foundry/foundry-models/how-to/configure-entra-id
 #          (section "Use Microsoft Entra ID in your code", Python tab)
 # Needs: a Microsoft Foundry resource with one model deployment; `az login`; the role named on that page for

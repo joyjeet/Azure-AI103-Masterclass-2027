@@ -1,4 +1,4 @@
-# NOT YET RUN: written from the documentation on 2026-12-14; no Azure resource was used. Run and capture during production.
+# RAN 2026-12-14: succeeded against a real Foundry project (GPT-5.2, Global Standard); output in docs/evidence/captures/ep03-chat-and-stream.json. Written from the documentation (see SOURCES.md).
 #
 # Chapter 3 lab: a two-turn conversation and a streamed answer. The second turn passes the id of
 # the first response, so the service supplies the earlier turn and you send only the new message.

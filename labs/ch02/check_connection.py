@@ -1,4 +1,4 @@
-# NOT YET RUN: written from the documentation on 2026-12-14; no Azure resource was used. Run and capture during production.
+# RAN 2026-12-14: succeeded against a real Foundry project (GPT-5.2, Global Standard); output in docs/evidence/captures/ep02-check-connection.json. Written from the documentation (see SOURCES.md).
 #
 # Chapter 2 lab: connect an application to a Foundry project and prove three things:
 # the endpoint and your identity work, a model deployment exists, and one model call succeeds.

@@ -1,4 +1,4 @@
-# NOT YET RUN: written from the documentation on 2026-12-14; no Azure resource was used. Run and capture during production.
+# RAN 2026-12-14: succeeded against a real Foundry project (GPT-5.2, Global Standard); output in docs/evidence/captures/ep04-retry-options.json. Written from the documentation (see SOURCES.md).
 # Follows: https://learn.microsoft.com/en-us/azure/foundry/openai/how-to/quota
 #          (section "Implement retry logic with exponential backoff", option 1: the SDK's built-in retry)
 #          The page shows max_retries and with_options on the AzureOpenAI client; this script applies the same

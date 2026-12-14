@@ -1,4 +1,4 @@
-# NOT YET RUN: written from the documentation on 2026-12-14; no Azure resource was used. Run and capture during production.
+# RAN 2026-12-14: succeeded against a real Foundry project (GPT-5.2, Global Standard); output in docs/evidence/captures/ep02-openai-v1.json. Written from the documentation (see SOURCES.md).
 #
 # Chapter 2 lab: call the same Foundry resource through its OpenAI v1 endpoint with the OpenAI SDK,
 # still without a key. Use this endpoint for maximum OpenAI compatibility and for embeddings; it does

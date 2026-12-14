@@ -1,4 +1,4 @@
-# NOT YET RUN: written from the documentation on 2026-12-14; no Azure resource was used. Run and capture during production.
+# RAN 2026-12-14: succeeded against a real Foundry project (GPT-5.2, Global Standard); output in docs/evidence/captures/ep04-rate-limit-headers.json. Written from the documentation (see SOURCES.md).
 # Follows: https://learn.microsoft.com/en-us/azure/foundry/concepts/authentication-authorization-foundry
 #          (token with DefaultAzureCredential + requests) and
 #          https://learn.microsoft.com/en-us/azure/foundry/openai/how-to/quota (section "Rate limit response headers")

@@ -1,4 +1,4 @@
-# NOT YET RUN: written from the documentation on 2026-12-14; no Azure resource was used. Run and capture during production.
+# RAN 2026-12-14: succeeded against a real Foundry project (GPT-5.2, Global Standard); output in docs/evidence/captures/ep02-agent-version.json. Written from the documentation (see SOURCES.md).
 #
 # Chapter 2 lab: create a version of a prompt agent in the project, send it one question through a
 # client bound to the agent, and delete the version again. Exam objective D1.7 (configure model and

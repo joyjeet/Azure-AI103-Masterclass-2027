@@ -1,0 +1,44 @@
+# NOT YET RUN: written from the documentation on 2026-12-14; no Azure resource and no GitHub workflow run was used.
+# Follows: https://learn.microsoft.com/en-us/azure/foundry/how-to/evaluation-github-action (preview feature)
+# To use it, copy this file to .github/workflows/agent-evaluation.yml in your own repository.
+# Needs: a Foundry project with a published agent version; a Microsoft Entra application or user-assigned managed
+#        identity with a federated credential for this repository (OpenID Connect) and the Foundry User role at
+#        the project scope; the three repository variables below. No client secret is stored.
+# Cost class: medium: under 5 USD per run with this three-query data file (agent calls plus evaluator calls).
+#             The documentation advises against running an evaluation on every commit.
+# Clean-up: disable or delete the workflow; remove the federated credential and the role assignment.
+name: "AI Agent Evaluation"
+
+on:
+  workflow_dispatch:
+  push:
+    branches:
+      - main
+    paths:
+      - "agents/**"
+
+permissions:
+  id-token: write
+  contents: read
+
+jobs:
+  run-action:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Azure login using Federated Credentials
+        uses: azure/login@v2
+        with:
+          client-id: ${{ vars.AZURE_CLIENT_ID }}
+          tenant-id: ${{ vars.AZURE_TENANT_ID }}
+          subscription-id: ${{ vars.AZURE_SUBSCRIPTION_ID }}
+
+      - name: Run Evaluation
+        uses: microsoft/ai-agent-evals@v3-beta
+        with:
+          azure-ai-project-endpoint: ${{ vars.FOUNDRY_PROJECT_ENDPOINT }}
+          deployment-name: ${{ vars.MODEL_DEPLOYMENT_NAME }}
+          agent-ids: "trailhead-assistant:1,trailhead-assistant:2"
+          data-path: ${{ github.workspace }}/labs/ch04/eval-data.json

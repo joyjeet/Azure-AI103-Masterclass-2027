@@ -1,0 +1,16 @@
+{
+  "analyzerId": "trailhead-damage-form",
+  "description": "Extracts booking, item, fees and customer confirmation from Trailhead Gear Rentals damage report forms",
+  "baseAnalyzerId": "prebuilt-layout",
+  "config": {"enableOcr": true, "enableLayout": true, "returnDetails": true},
+  "fieldSchema": {
+    "name": "DamageForm",
+    "fields": {
+      "BookingNumber": {"type": "string", "method": "extract", "description": "Booking number printed after the label Booking"},
+      "TotalFeesEur": {"type": "decimal", "method": "extract", "description": "Total fees in euros"},
+      "DamageType": {"type": "string", "method": "classify"},
+      "Findings": {"type": "array", "method": "generate", "description": "Rows of the findings table"},
+      "Summary": {"type": "string", "method": "summarize", "description": "One sentence summary of the report"}
+    }
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "_note": "Author-written fixture for offline tests. It follows the documented response shape of a Content Understanding analyze operation. It is NOT output of the service: the document, the values, the confidence scores and the source strings are invented.",
+  "id": "00000000-0000-0000-0000-000000000000",
+  "status": "Succeeded",
+  "result": {
+    "analyzerId": "trailhead_damage_form",
+    "contents": [
+      {
+        "path": "input1",
+        "markdown": "<!-- PageNumber=\"1\" -->\n# Damage report\n\nBooking: TG-2027-00418\n\nItem: Ridgeline 2-person tent (TG-TENT-2)\n\n## Findings\n\n<table>\n<tr><th>Finding</th><th>Quantity</th><th>Fee (EUR)</th></tr>\n<tr><td>Broken tent pole section</td><td>2</td><td>50</td></tr>\n<tr><td>Wet tent, drying</td><td>1</td><td>12</td></tr>\n</table>\n\n<!-- PageBreak -->\n<!-- PageNumber=\"2\" -->\n## Fees\n\nTotal fees: 62 euros\n\n## Customer statement\n\nThe poles snapped in the wind on day three.\n\n☒ Customer was informed of the fees\n\n☐ Customer disputes the fees",
+        "fields": {
+          "BookingNumber": {"type": "string", "valueString": "TG-2027-00418", "confidence": 0.97, "source": "D(1,1.0,1.4,3.2,1.4,3.2,1.7,1.0,1.7)"},
+          "Sku": {"type": "string", "valueString": "TG-TENT-2", "confidence": 0.93, "source": "D(1,1.0,2.0,4.8,2.0,4.8,2.3,1.0,2.3)"},
+          "TotalFeesEur": {"type": "number", "valueNumber": 62, "confidence": 0.84, "source": "D(2,1.0,1.4,3.0,1.4,3.0,1.7,1.0,1.7)"},
+          "DamageType": {"type": "string", "valueString": "broken_pole"},
+          "CustomerInformed": {"type": "boolean", "valueBoolean": true, "confidence": 0.76},
+          "StaffName": {"type": "string"}
+        }
+      }
+    ]
+  }
+}
